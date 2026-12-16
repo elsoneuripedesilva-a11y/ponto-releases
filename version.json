@@ -1,5 +1,5 @@
 {
     "apkUrl":  "https://github.com/elsoneuripedesilva-a11y/ponto-releases/releases/latest/download/Ponto.apk",
-    "version":  "1.0.6",
-    "notes":  "Ponto v1.0.6 - Removido numero 0 antes de Plantao no calendario e teclado numerico automatico com pontuacao nas horas"
+    "version":  "1.0.7",
+    "notes":  "Ponto v1.0.7 - Digitacao de hora em 1 toque (teclado numerico + pontuacao automatica) e configuracao de feriados do ano em Configuracoes"
 }

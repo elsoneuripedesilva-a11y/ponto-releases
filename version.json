@@ -1,5 +1,5 @@
 {
     "apkUrl":  "https://github.com/elsoneuripedesilva-a11y/ponto-releases/releases/latest/download/Ponto.apk",
-    "version":  "1.0.5",
-    "notes":  "Ponto v1.0.5 - Atualizacao automatica global sem erro 403, sem dados pessoais, tolerancia +/-5 min, sobreaviso com almoco no sabado e quebra de linha na justificativa"
+    "version":  "1.0.6",
+    "notes":  "Ponto v1.0.6 - Removido numero 0 antes de Plantao no calendario e teclado numerico automatico com pontuacao nas horas"
 }
